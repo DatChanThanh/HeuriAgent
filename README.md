@@ -121,12 +121,13 @@ dataset_generator/
 
 The provided MATLAB scripts support waveform generation, channel simulation, noise injection, and time–frequency representation using the Smoothed Pseudo Wigner–Ville Distribution (SPWVD).
 
+The generated spectrograms are exported as 224 × 224 images for waveform classification.
+
+The original MATLAB generation scripts are retained for dataset reproducibility.
+
+
 
 
 For any questions, technical issues, or further discussions,
 please contact [Thanh-Dat Tran](https://github.com/DatChanThanh)
 via email at [trandatt21@gmail.com](mailto:trandatt21@gmail.com).
-
-The generated spectrograms are exported as 224 × 224 images for waveform classification.
-
-The original MATLAB generation scripts are retained for dataset reproducibility.
