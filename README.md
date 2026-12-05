@@ -1,7 +1,5 @@
 # HeuriAgent
 
-Official implementation of **HeuriAgent: Automated Heuristic Evolution via Multi-Agent Large Language Models for Robust Waveform Classification**.
-
 ## 1. Environment
 
 ### Requirements
@@ -61,6 +59,10 @@ The dataset consists of 384,000 SPWVD spectrograms from 12 radar and communicati
 
 The dataset is divided into training, validation, and test sets with a ratio of 60:20:20.
 
+The dataset is available for download via
+[Google Drive](https://drive.google.com/file/d/1j0FGvQ-k3J1dLoVDFbwTvmfJ-Oxu56z2/view?usp=sharing).
+Please report any issues with dataset access.
+
 | Dataset | Samples | Ratio |
 |---|---:|---:|
 | Training | 230,400 | 60% |
@@ -117,6 +119,12 @@ dataset_generator/
 ```
 
 The provided MATLAB scripts support waveform generation, channel simulation, noise injection, and time–frequency representation using the Smoothed Pseudo Wigner–Ville Distribution (SPWVD).
+
+
+
+For any questions, technical issues, or further discussions,
+please contact [Thanh-Dat Tran](https://github.com/DatChanThanh)
+via email at [trandatt21@gmail.com](mailto:trandatt21@gmail.com).
 
 The generated spectrograms are exported as 224 × 224 images for waveform classification.
 
