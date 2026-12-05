@@ -7,7 +7,8 @@
 - Python 3.11 or later
 - PyTorch and Torchvision
 - CUDA-compatible GPU (recommended for training)
-- LM Studio with DeepSeek-Coder-V2
+- LM Studio with 
+DeepSeek-Coder-V2-Lite-Instruct
 
 ### Installation
 
@@ -37,7 +38,7 @@ pip install -r requirements.txt
 
 ### Local LLM Configuration
 
-Load DeepSeek-Coder-V2 in LM Studio and start the local API server:
+Load DeepSeek-Coder-V2-Lite-Instruct in LM Studio and start the local API server:
 
 ```text
 http://localhost:1234/v1
