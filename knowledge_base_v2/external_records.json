@@ -1,0 +1,97 @@
+[
+  {
+    "source": "arxiv",
+    "title": "Adaptive Frequency Filters As Efficient Global Token Mixers",
+    "authors": [
+      "Zhipeng Huang",
+      "Zhizheng Zhang",
+      "Cuiling Lan",
+      "Zheng-Jun Zha",
+      "Yan Lu",
+      "Baining Guo"
+    ],
+    "year": 2023,
+    "arxiv_id": "2307.14008",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "url": "https://arxiv.org/abs/2307.14008",
+    "pdf_url": "https://arxiv.org/pdf/2307.14008",
+    "text": "With this insight, we propose Adaptive Frequency Filtering (AFF) token mixer.",
+    "text_type": "provider_abstract_excerpt",
+    "approval": "manual_curated_proposed",
+    "retrieval_method": "assistant_web_research_not_research_agent",
+    "relevance_note": "Fourier-domain filtering and efficient feature mixing; the proposed neural operator is not itself a parameter-free SPWVD transform.",
+    "retrieved_at": "2026-12-04T18:14:46.313952+00:00",
+    "identity_keys": [
+      "arxiv:2307.14008",
+      "title:adaptivefrequencyfiltersasefficientglobaltokenmixers"
+    ],
+    "record_id": "f3a08164e3c7de1f"
+  },
+  {
+    "source": "arxiv",
+    "title": "Efficient Frequency Domain-based Transformers for High-Quality Image Deblurring",
+    "authors": [
+      "Lingshun Kong",
+      "Jiangxin Dong",
+      "Mingqiang Li",
+      "Jianjun Ge",
+      "Jinshan Pan"
+    ],
+    "year": 2022,
+    "arxiv_id": "2211.12250",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "url": "https://arxiv.org/abs/2211.12250",
+    "pdf_url": "https://arxiv.org/pdf/2211.12250",
+    "text": "We present an effective and efficient method that explores the properties of Transformers in the frequency domain for high-quality image deblurring.",
+    "text_type": "provider_abstract_excerpt",
+    "approval": "manual_curated_proposed",
+    "retrieval_method": "assistant_web_research_not_research_agent",
+    "relevance_note": "Frequency-domain restoration and convolution-theorem motivation; not a direct recipe for the final HeuristicEnhancer.",
+    "retrieved_at": "2026-12-04T18:14:46.314025+00:00",
+    "identity_keys": [
+      "arxiv:2211.12250",
+      "title:efficientfrequencydomainbasedtransformersforhighqualityimagedeblurring"
+    ],
+    "record_id": "3a469d8e783fe448"
+  },
+  {
+    "source": "arxiv",
+    "title": "Modulation Classification Through Deep Learning Using Resolution Transformed Spectrograms",
+    "authors": [
+      "Muhammad Waqas",
+      "Muhammad Ashraf",
+      "Muhammad Zakwan"
+    ],
+    "year": 2023,
+    "arxiv_id": "2306.04655",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "url": "https://arxiv.org/abs/2306.04655",
+    "pdf_url": "https://arxiv.org/pdf/2306.04655",
+    "text": "Additionally, we perform resolution transformation of spectrograms that results up to 99.61% of computational load reduction and 8x faster conversion from the received I/Q data.",
+    "text_type": "provider_abstract_excerpt",
+    "approval": "manual_curated_proposed",
+    "retrieval_method": "assistant_web_research_not_research_agent",
+    "relevance_note": "Spectrogram representations and computational tradeoffs; input shape must remain fixed in HeuriAgent.",
+    "retrieved_at": "2026-12-04T18:14:46.314046+00:00",
+    "identity_keys": [
+      "arxiv:2306.04655",
+      "title:modulationclassificationthroughdeeplearningusingresolutiontransformedspectrograms"
+    ],
+    "record_id": "29688ebe32a16844"
+  },
+  {
+    "source": "arxiv",
+    "title": "DenoMAE: A Multimodal Autoencoder for Denoising Modulation Signals",
+    "authors": [
+      "Atik Faysal",
+      "Taha Boushine",
+      "Mohammad Rostami",
+      "Reihaneh Gh. Roshan",
+      "Huaxia Wang",
+      "Nikhil Muralidhar",
+      "Avimanyu Sahoo",
+      "Yu-Dong Yao"]}
+    ]

@@ -1,0 +1,79 @@
+{
+  "training": {
+    "epochs": 60,
+    "patience": 10,
+    "lr": 0.001,
+    "weights": null,
+    "checkpoint": "checkpoints/mobilenetv2.pt"
+  },
+  "search": {
+    "population": 4,
+    "generations": 15,
+    "parameter_limit": 100000,
+    "flops_limit": 100000000,
+    "internal_attempts": 3,
+    "review_attempts": 3,
+    "execution_attempts": 2,
+    "repair_attempts": 3,
+    "candidate_timeout_seconds": 7200,
+    "review_mode": "hybrid"
+  },
+  "llm": {
+    "base_url": "http://localhost:1234/v1",
+    "model": "deepseek-coder-v2-lite-instruct",
+    "temperature": 0.3,
+    "max_tokens": 4000,
+    "timeout": 180,
+    "checkpoint_identifier": null,
+    "quantization": null,
+    "lm_studio_version": null,
+    "extra_decoding": {},
+    "api_key_env": "LM_STUDIO_API_KEY"
+  },
+  "rag": {
+    "corpus": "knowledge_base_v2",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_revision": null,
+    "chunk_size": 800,
+    "overlap": 150,
+    "top_k": 4,
+    "external_limit": 5,
+    "equation_context_chars": 300,
+    "mode": "frozen",
+    "discovery": {
+      "sources": {
+        "arxiv": true,
+        "semantic_scholar": true,
+        "ieee_xplore": true
+      },
+      "queries": [
+        "radar waveform classification",
+        "spectrogram noise suppression",
+        "time frequency windowing",
+        "covariance whitening transformation",
+        "statistical signal normalization",
+        "Fourier image filtering",
+        "residual image restoration",
+        "parameter free denoising"
+      ],
+      "results_per_query": 10,
+      "request_interval_seconds": 3,
+      "timeout_seconds": 30,
+      "objective": "Discover diverse deterministic, non-parametric, shape-preserving preprocessing operators for robust radar-communication waveform classification on SPWVD spectrograms with a frozen CNN. Seek mathematical foundations and lightweight structural guidance without changing the classifier.",
+      "year_min": 2021,
+      "year_max": 2026,
+      "max_download_attempts": 40
+    }
+  },
+  "xai": {
+    "samples_per_class": 5,
+    "subset_seed": 0,
+    "activation_threshold": 0.5,
+    "frequency_axis": null,
+    "magnitude_source": "sidecar",
+    "magnitude_suffix": ".npy"
+  },
+  "seed": 0,
+  "configuration": "full",
+  "dataset_config": "dataset.yaml"
+}

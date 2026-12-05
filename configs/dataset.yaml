@@ -1,0 +1,115 @@
+# Generator settings transcribed from the supplied MATLAB source (code.zip).
+# Expected counts are design targets, not observations of the historical split.
+name: racomDataset12class
+provenance:
+  source: dataset_generator/mainProgramDataGeneration.m
+  matlab_release: null  # Confirm the release used to generate the original data.
+  communication_seed: null  # No rng call in communication branch.
+  radar_seed: 0
+  original_split_manifest: null
+  original_dataset_verified: false
+
+data:
+  train: PATH_TO_TRAIN
+  validation: PATH_TO_VALIDATION
+  test: PATH_TO_TEST
+  batch_size: 32
+  workers: 4
+  mean: [0.5, 0.5, 0.5]  # Existing Python rebuild setting; historical value unverified.
+  std: [0.5, 0.5, 0.5]
+  image_mode: grayscale_rgb
+  image_size: [224, 224]
+
+classes:
+  communication: [BPSK, QPSK, GFSK, CPFSK, PAM4, 16-QAM, B-FM, DSB-AM]
+  radar: [LFM, Rect, Barker, StepFM]
+  model_class_order: [B-FM, DSBAM, BPSK, QPSK, 16-QAM, PAM4, GFSK, CPFSK, LFM, Rect, Barker, StepFM]
+  folder_aliases: {DSB-AM: DSBAM}
+  count: 12
+
+sampling:
+  communication:
+    fs_hz: 200000
+    digital_samples_per_symbol: 8
+    source_samples_before_framing: 2048
+    frame_samples: 1024
+    frame_duration_s: 0.00512
+    frame_step_samples: 1024
+    transient_offset_samples: 25
+    random_offset_samples_inclusive: [0, 8]
+    frame_normalization: unit_energy
+    digital_reference_carrier_hz: 900000000
+    analog_reference_carrier_hz: 100000000
+    rrc: {waveforms: [BPSK, QPSK, 16-QAM, PAM4], rolloff: 0.35, span_symbols: 4}
+    qpsk_phase_offset_rad: 0.7853981633974483
+    gfsk: {bandwidth_time_product: 0.35, modulation_index: 1, modulation_order: 2}
+    cpfsk: {modulation_index: 0.5, modulation_order: 2}
+    b_fm: {frequency_deviation_hz: 75000, preemphasis_s: 0.000075, provenance: MATLAB object defaults described in supplied modulator comments}
+    dsb_am: {if_carrier_hz: 50000}
+    audio_source: dataset_generator/audio_mix_441.wav
+    audio_resampler_bandwidth_hz: 30000
+  radar:
+    fs_hz: 100000000
+    frame_samples: 1024
+    frame_duration_s: 0.00001024
+    waveform_output_format: Samples
+    unit_energy_normalization: false
+    fc_parameter_hz_range: [16666666.666666666, 20000000]
+    applied_frequency_offset: Fc/10
+    frequency_offset_hz_range: [1666666.6666666667, 2000000]
+    rect_lfm:
+      pulse_samples_range_inclusive: [512, 1920]
+      pulse_sample_selection: round_uniform_continuous
+      prf_formula: Fs/Npw
+    lfm: {sweep_bandwidth_hz_range: [5000000, 6250000], sweep_directions: [Up, Down]}
+    barker:
+      num_chips_choices: [3, 4, 5, 7, 11]
+      ncc_choices: [1, 5]
+      chip_width_samples_formula: round(Ncc/Fc*Fs)-1
+      prf_formula: Fs/(chipWidthSamples*numChips+1)
+    step_fm:
+      pulse_samples_range_inclusive: [512, 1024]
+      num_steps_choices: [3, 4, 5, 7, 11]
+      prf_guard_samples_range_inclusive: [50, 100]
+      frequency_step_formula: randi(5)*PRF
+
+channel:
+  model: comm.RicianChannel
+  k_factor_linear: 4
+  path_delays_ns: [0, 30, 150, 310, 370, 710, 1090]
+  average_path_gains_db: [0, -1.5, -1.4, -3.6, -0.6, -9.1, -7.0]
+  radar_delay_samples: [0, 3, 15, 31, 37, 71, 109]
+  communication_delay_samples: [0, 0.006, 0.03, 0.062, 0.074, 0.142, 0.218]
+  doppler_max_hz_choices: [0, 4, 70, 300]
+  communication_clock_offset_ppm_range: [-5, 5]
+  communication_clock_offset_cfo_formula: -(C-1)*fc
+  communication_timing_drift_interpolation: linear_interp1
+  communication_order: [Rician_fading_with_MaximumDopplerShift, clock_frequency_offset, clock_timing_drift, AWGN, framing_and_unit_energy]
+  radar_order: [AWGN, frequency_offset_Fc_over_10, Rician_fading_with_MaximumDopplerShift]
+  snr_db: [-5, 0, 5, 10, 15, 20, 25, 30]
+  noise_reference: nominal_unit_power  # awgn(wav,SNR) / comm.AWGNChannel defaults; not measured post-channel SNR.
+
+spwvd:
+  matlab_function: wvd
+  method: smoothedPseudo
+  time_window: {type: Kaiser, length: 101, beta: 20}
+  frequency_window: {type: Kaiser, length: 101, beta: 20}
+  num_frequency_points: 224
+  num_time_points: 224
+  map_normalization: minmax_rescale_0_1
+  image: {format: PNG, bit_depth: 8, channels_on_disk: 1, channels_in_model: 3, channel_construction: replicate_grayscale}
+  matrix_export: direct_imwrite_without_flip_or_transpose
+  filename_pattern: 'signal_snr%02d_doppler%03d_img%05d.png'
+  filename_snr_encoding: one_based_index_into_snr_db
+  frequency_axis: null  # Obtain the actual frequency vector with the supplied MATLAB probe.
+  raw_tfd_sidecars_available: false  # Generator saves PNG only.
+  grayscale_semantics: rescaled_signed_TFD_intensity_not_raw_magnitude
+
+splits:
+  fractions: {train: 0.6, validation: 0.2, test: 0.2}
+  stratification: [class, snr_db]
+  frames_per_class_per_snr: 4000
+  expected_total: 384000
+  expected_counts: {train: 230400, validation: 76800, test: 76800}
+  expected_per_class_snr: {train: 2400, validation: 800, test: 800}
+  historical_manifest_verified: false

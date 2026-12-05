@@ -1,0 +1,11 @@
+torch>=2.4,<3
+torchvision>=0.19,<1
+numpy>=1.26,<3
+scipy>=1.11,<2
+Pillow>=10
+pypdf>=4
+sentence-transformers>=3,<6
+faiss-cpu>=1.8,<2
+requests>=2.31
+pytest>=8
+PyYAML>=6,<7

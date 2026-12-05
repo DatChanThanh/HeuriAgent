@@ -1,0 +1,6 @@
+{
+  "low_frequency": "Potential background interference. Refine the heuristic through frequency-domain filtering or regularized covariance whitening.",
+  "temporal_edge": "Potential temporal-boundary artifacts. Refine the heuristic through deterministic temporal windowing.",
+  "general": "Refine the time-frequency representation while preserving informative signal structures.",
+  "fallback": "Preserve the deterministic, residual, float32-safe, and shape-preserving properties of the current heuristic."
+}

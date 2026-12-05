@@ -1,0 +1,5 @@
+[
+  {"name":"Hybrid time-frequency refinement", "directive":"Consider robust normalization, temporal windowing, FFT-based filtering and compact covariance correction with residual fusion. Preserve useful prior components; select only justified operations."},
+  {"name":"Temporal and spectral refinement", "directive":"Consider deterministic boundary smoothing or Hanning windowing and frequency-domain filtering. Keep the residual correction modest and preserve discriminative structures."},
+  {"name":"Statistical and spectral refinement", "directive":"Consider per-sample normalization, regularized 3x3 channel covariance correction and FFT-based filtering. Avoid full spatial covariance and unbudgeted operations."}
+]

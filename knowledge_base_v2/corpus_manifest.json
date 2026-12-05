@@ -1,0 +1,194 @@
+{
+  "status": "manual_revision_corpus_not_historical",
+  "papers": [
+    {
+      "authors": [
+        "Prakash Suman",
+        "Yanzhen Qu"
+      ],
+      "year": 2025,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2507.04586",
+      "venue": "arXiv preprint",
+      "arxiv_id": "2507.04586",
+      "id": "manual_24fa623e138aea4fadc5",
+      "file": "papers/A Lightweight Deep Learning Model for Automatic   Modulation Classification using Dual Path Deep   Residual Shrinkage Network.pdf",
+      "title": "A Lightweight Deep Learning Model for Automatic Modulation Classification using Dual Path Deep Residual Shrinkage Network",
+      "title_source": "user_metadata",
+      "source": "user_supplied_pdf",
+      "sha256": "24fa623e138aea4fadc5be5d52e697de570f571a6d0bebf19621892eb09aa04e",
+      "pages": 14
+    },
+    {
+      "authors": [
+        "Zhiyi Zeng",
+        "Peng Han",
+        "Wei Zhang",
+        "Yong Zhou",
+        "Xubiao Deng",
+        "Da Zhang",
+        "Yaqian Shi",
+        "Ying Chang",
+        "Hu Ji",
+        "Rui Dai",
+        "Jianzhong Zhang"
+      ],
+      "year": 2024,
+      "doi": "10.1186/s40623-024-02081-w",
+      "url": "https://doi.org/10.1186/s40623-024-02081-w",
+      "venue": "Earth, Planets and Space",
+      "id": "manual_2803314e26e515b36398",
+      "file": "papers/An adaptive parameter-free seismic data   denoising approach by combining general   cross-validation thresholding and pixel   connectivity in synchrosqueezed domain.pdf",
+      "title": "An adaptive parameter-free seismic data denoising approach by combining general cross-validation thresholding and pixel connectivity in synchrosqueezed domain",
+      "title_source": "user_metadata",
+      "source": "user_supplied_pdf",
+      "sha256": "2803314e26e515b3639854b9d1856a535582eb19f6c675d08b7a688b02bc34ac",
+      "pages": 22
+    },
+    {
+      "authors": [
+        "Marta Walenczykowska",
+        "Adam Kawalec",
+        "Ksawery Krenc"
+      ],
+      "year": 2023,
+      "doi": "10.3390/s23041986",
+      "url": "https://doi.org/10.3390/s23041986",
+      "venue": "Sensors",
+      "id": "manual_9d204e4a825715640614",
+      "file": "papers/An Application of Analytic Wavelet Transform and  Convolutional Neural Network for Radar Intrapulse  Modulation Recognition.pdf",
+      "title": "An Application of Analytic Wavelet Transform and Convolutional Neural Network for Radar Intrapulse Modulation Recognition",
+      "title_source": "user_metadata",
+      "source": "user_supplied_pdf",
+      "sha256": "9d204e4a825715640614e827dfca5d3ff6cfc4c436c6c1a207c3be08f36f9255",
+      "pages": 18
+    },
+    {
+      "authors": [
+        "Xiaoya Zuo",
+        "Yuan Yang",
+        "Rugui Yao",
+        "Ye Fan",
+        "Lu Li"
+      ],
+      "year": 2024,
+      "doi": "10.3390/rs16234550",
+      "url": "https://doi.org/10.3390/rs16234550",
+      "venue": "Remote Sensing",
+      "id": "manual_1d795592e09c2ce6d007",
+      "file": "papers/An Automatic Modulation Recognition Algorithm Based on Time–Frequency Features and Deep Learning with Fading Channels.pdf",
+      "title": "An Automatic Modulation Recognition Algorithm Based on Time–Frequency Features and Deep Learning with Fading Channels",
+      "title_source": "user_metadata",
+      "source": "user_supplied_pdf",
+      "sha256": "1d795592e09c2ce6d0072b8a2638d372c0e9d84d770ed248832f023d9999ed58",
+      "pages": 20
+    },
+    {
+      "authors": [
+        "Hemkant Nehete",
+        "Amit Monga",
+        "Partha Kaushik",
+        "Brajesh Kumar Kaushik"
+      ],
+      "year": 2024,
+      "doi": "10.1109/CVPRW63382.2024.00608",
+      "url": "https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/html/Nehete_Fourier_Prior-Based_Two-Stage_Architecture_for_Image_Restoration_CVPRW_2024_paper.html",
+      "venue": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+      "id": "manual_3b137b6c508acf96d940",
+      "file": "papers/Fourier Prior-Based Two-Stage Architecture for Image Restoration.pdf",
+      "title": "Fourier Prior-Based Two-Stage Architecture for Image Restoration",
+      "title_source": "user_metadata",
+      "source": "user_supplied_pdf",
+      "sha256": "3b137b6c508acf96d9407624fab1212b5f2a65d9c0e8cc5ae6856158b9ea15d2",
+      "pages": 10
+    },
+    {
+      "authors": [
+        "Yuzhi Qi",
+        "Lei Ni",
+        "Xun Feng",
+        "Hongquan Li",
+        "Yujia Zhao"
+      ],
+      "year": 2025,
+      "doi": "10.3390/electronics14214214",
+      "url": "https://doi.org/10.3390/electronics14214214",
+      "venue": "Electronics",
+      "id": "manual_638a452d4d967add5510",
+      "file": "papers/LPI Radar Waveform Modulation Recognition Based on Improved EfficientNet.pdf",
+      "title": "LPI Radar Waveform Modulation Recognition Based on Improved EfficientNet",
+      "title_source": "user_metadata",
+      "source": "user_supplied_pdf",
+      "sha256": "638a452d4d967add5510b6959be264a488eceaa06b7b46de3ac9116afe8e0441",
+      "pages": 14
+    },
+    {
+      "authors": [
+        "Jen-Chieh Cheng",
+        "Jian-Jiun Ding"
+      ],
+      "year": 2026,
+      "doi": "10.1186/s13634-025-01287-8",
+      "url": "https://doi.org/10.1186/s13634-025-01287-8",
+      "venue": "EURASIP Journal on Advances in Signal Processing",
+      "id": "manual_041a45aaa90237587426",
+      "file": "papers/Multitaper adaptive time–frequency   windowed synchroextracting transform based   on the reliable region of window width.pdf",
+      "title": "Multitaper adaptive time–frequency windowed synchroextracting transform based on the reliable region of window width",
+      "title_source": "user_metadata",
+      "source": "user_supplied_pdf",
+      "sha256": "041a45aaa9023758742699e551fe287f89f65335c1fb2de058decc7bd86cba8d",
+      "pages": 24
+    },
+    {
+      "authors": [
+        "Jonathan Gillard",
+        "Emily O’Riordan",
+        "Anatoly Zhigljavsky"
+      ],
+      "year": 2023,
+      "doi": "10.1007/s00180-022-01277-6",
+      "url": "https://doi.org/10.1007/s00180-022-01277-6",
+      "venue": "Computational Statistics",
+      "id": "manual_00e5eef3eee14f9fe7ae",
+      "file": "papers/Polynomial whitening for high‑dimensional data.pdf",
+      "title": "Polynomial whitening for high-dimensional data",
+      "title_source": "user_metadata",
+      "source": "user_supplied_pdf",
+      "sha256": "00e5eef3eee14f9fe7ae649fd0c058f67c5771784ed5fc43bc63656032d848c9",
+      "pages": 35
+    },
+    {
+      "authors": [
+        "Taesung Kim",
+        "Jinhee Kim",
+        "Yunwon Tae",
+        "Cheonbok Park",
+        "Jang-Ho Choi",
+        "Jaegul Choo"
+      ],
+      "year": 2022,
+      "doi": null,
+      "url": "https://openreview.net/forum?id=cGDAkQo1C0p",
+      "venue": "International Conference on Learning Representations (ICLR 2022)",
+      "id": "manual_f535747f34dc8f627e06",
+      "file": "papers/REVERSIBLE INSTANCE NORMALIZATION FOR  ACCURATE TIME-SERIES FORECASTING AGAINST  DISTRIBUTION SHIFT.pdf",
+      "title": "Reversible Instance Normalization for Accurate Time-Series Forecasting against Distribution Shift",
+      "title_source": "user_metadata",
+      "source": "user_supplied_pdf",
+      "sha256": "f535747f34dc8f627e06d94cdbb603dba8436fd86331582581b7ad4f11facbe3",
+      "pages": 25
+    },
+    {
+      "authors": [
+        "Liangyu Chen",
+        "Xiaojie Chu",
+        "Xiangyu Zhang",
+        "Jian Sun"
+      ],
+      "year": 2022,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2204.04676",
+      "venue": "European Conference on Computer Vision (ECCV 2022)",
+      "arxiv_id": "2204.04676"
+    }]
+}

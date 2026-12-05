@@ -1,0 +1,18 @@
+{
+  "system_config": {
+    "num_classes": 12,
+    "input_channels": 3,
+    "snr_db_range": [-5, 30],
+    "img_size": 224,
+    
+    "batch_size": 32
+  },
+  "ml_invariants": {
+    "transfer_learning": "The model MUST leverage pre-trained architectures (e.g., ResNet, MobileNet) to combat the extreme vary SNRs noise floor. Training from scratch will fail to converge.",
+    "output_activation": "The final layer must output raw logits (size 12). Softmax should be handled internally by nn.CrossEntropyLoss() during training."
+  },
+  "eoh_constraints": {
+    "tensor_shapes": "Input MUST be exactly (B, 3, 224, 224). Output MUST be exactly (B, 12).",
+    "pytorch_strict_rules": "1. Do not use complex64. Use float32. 2. Must define: class WaveformClassifier(nn.Module), def train_model(model, train_loader), def evaluate_model(model, test_loader)."
+  }
+}
